@@ -1,0 +1,16 @@
+ProductID,Name,Category,Price,Quantity,Location,reorder_level,Discount
+P001,iPhone 14 Pro,Electronics,120000,50,Delhi,10,0
+P002,Samsung Galaxy S23,Electronics,80000,5,Mumbai,10,5
+P003,MacBook Air M2,Electronics,95000,20,Bangalore,5,10
+P004,AirPods Pro,Electronics,22000,0,Chennai,5,0
+P005,Nike Air Max,Clothing,8500,200,Delhi,20,15
+P006,Adidas Hoodie,Clothing,4500,120,Mumbai,15,0
+P007,Dining Table,Home & Garden,25000,15,Bangalore,5,5
+P008,Office Chair,Home & Garden,12000,40,Chennai,10,0
+P009,Coca Cola Pack,Food & Beverages,600,500,Delhi,50,0
+P010,Pepsi Pack,Food & Beverages,580,300,Mumbai,40,0
+P011,Rice Bag 25kg,Food & Beverages,1200,100,Bangalore,20,0
+P012,LED TV 55inch,Electronics,60000,8,Delhi,5,20
+P013,Washing Machine,Home & Garden,35000,3,Mumbai,5,10
+P014,T-Shirt Cotton,Clothing,1200,400,Chennai,30,0
+P015,Jeans Slim Fit,Clothing,2200,180,Bangalore,20,0

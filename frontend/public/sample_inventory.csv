@@ -1,0 +1,2 @@
+item_name,quantity,price,category,reorder_level,discount,status,region,last_updated
+Laptop,10,75000,Electronics,5,10.00,ok,West,2025-01-05
